@@ -9,9 +9,13 @@ En el móvil, desde el menú del navegador, "Añadir a pantalla de inicio" lo in
 ## El circuito
 Circuito de 1,96 km con tramos de asfalto y de tierra, bosque, prados, un lago y un río que se cruza por un vado.
 
+## Física
+Física real: suspensión en cada rueda, tracción total, saltos y vuelcos. Velocidad máxima de 220 km/h; el agarre cambia según el terreno (asfalto, tierra, hierba y agua).
+
 ## Controles
 - Mano derecha: **GAS** abajo a la derecha y **FRENO** a su izquierda. Con el coche parado, el freno da marcha atrás.
 - Mano izquierda: **◀ ▶** abajo a la izquierda.
+- **ENDEREZAR** (arriba a la derecha) pone el coche de pie si vuelca; si no lo pulsas, se endereza solo a los 2,5 s.
 - **COCHE** (arriba a la izquierda) cambia entre Subaru Impreza WRC, Lancia Stratos y Peugeot 205.
 - En ordenador también se juega con las flechas o WASD.
 
