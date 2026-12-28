@@ -9,8 +9,11 @@ En el móvil, desde el menú del navegador, "Añadir a pantalla de inicio" lo in
 ## El circuito
 Circuito de 1,96 km con tramos de asfalto y de tierra, bosque, prados, un lago y un río que se cruza por un vado.
 
+## Metas
+Una meta aparece en un punto al azar del mapa. La flecha verde de arriba apunta hacia ella y marca los metros que faltan; al pasar por dentro sale la siguiente en otra parte.
+
 ## Física
-Física real: suspensión en cada rueda, tracción total, saltos y vuelcos. Velocidad máxima de 220 km/h; el agarre cambia según el terreno (asfalto, tierra, hierba y agua).
+Física real: suspensión en cada rueda, tracción total, saltos y vuelcos. Girar no vuelca; un salto mal caído o un montículo pasado de lado, sí. Velocidad máxima de 220 km/h; el agarre cambia según el terreno (asfalto, tierra, hierba y agua).
 
 ## Controles
 - Mano derecha: **GAS** abajo a la derecha y **FRENO** a su izquierda. Con el coche parado, el freno da marcha atrás.
