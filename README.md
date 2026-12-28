@@ -1,0 +1,18 @@
+# Juego de rally
+
+Juego de rally en 3D para móvil (versión web). Se juega en vertical.
+
+**Jugar:** https://jorgejuanr6-cpu.github.io/juego-rally/
+
+En el móvil, desde el menú del navegador, "Añadir a pantalla de inicio" lo instala como una app.
+
+## Controles
+- Mano derecha: **GAS** abajo a la derecha y **FRENO** a su izquierda. Con el coche parado, el freno da marcha atrás.
+- Mano izquierda: **◀ ▶** abajo a la izquierda.
+- **COCHE** (arriba a la izquierda) cambia entre Subaru Impreza WRC, Lancia Stratos y Peugeot 205.
+- En ordenador también se juega con las flechas o WASD.
+
+## Créditos
+- Coches: ["Rally Cars Arcade"](https://sketchfab.com/3d-models/rally-cars-arcade-1eac413065ef4c35b9f43ceab3af5f21) by [The Ash Store](https://sketchfab.com/TheAshAssets), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Árboles: Stylized Nature MegaKit de [Quaternius](https://quaternius.com) (CC0).
+- Motor: [Godot Engine](https://godotengine.org) (licencia MIT, © Juan Linietsky, Ariel Manzur y colaboradores de Godot Engine).
