@@ -6,6 +6,9 @@ Juego de rally en 3D para móvil (versión web). Se juega en vertical.
 
 En el móvil, desde el menú del navegador, "Añadir a pantalla de inicio" lo instala como una app.
 
+## El circuito
+Circuito de 1,96 km con tramos de asfalto y de tierra, bosque, prados, un lago y un río que se cruza por un vado.
+
 ## Controles
 - Mano derecha: **GAS** abajo a la derecha y **FRENO** a su izquierda. Con el coche parado, el freno da marcha atrás.
 - Mano izquierda: **◀ ▶** abajo a la izquierda.
