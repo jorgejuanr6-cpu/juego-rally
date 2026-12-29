@@ -22,7 +22,7 @@ Low poly de colores vivos: cielo azul con nubes, prados verdes, tierra anaranjad
 - Mano derecha: **GAS** abajo a la derecha y **FRENO** a su izquierda. Con el coche parado, el freno da marcha atrás.
 - Mano izquierda: **◀ ▶** abajo a la izquierda.
 - **MANO** (redondo, entre las flechas y el freno): freno de mano para cruzar el coche en las curvas. En ordenador, Espacio.
-- **ENDEREZAR** (arriba a la derecha) pone el coche de pie si vuelca; si no lo pulsas, se endereza solo a los 2,5 s.
+- **ENDEREZAR** (arriba a la derecha): si vuelcas, el coche se queda volcado hasta que lo pulses; entonces se levanta y se da la vuelta (1,4 s).
 - **COCHE** (arriba a la izquierda) cambia entre Subaru Impreza WRC, Lancia Stratos y Peugeot 205.
 - En ordenador también se juega con las flechas o WASD.
 
