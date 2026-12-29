@@ -18,12 +18,15 @@ Física real: suspensión en cada rueda, tracción total, saltos y vuelcos. Gira
 ## Aspecto
 Low poly de colores vivos: cielo azul con nubes, prados verdes, tierra anaranjada y luz de mediodía.
 
+## Menú
+Al abrir, el menú principal: eliges vehículo con ◀ ▶ y modo (**CARRERA** contra 3 rivales a 5 metas, o **LIBRE** para conducir por el mapa). En la partida, **PAUSA** arriba a la izquierda.
+
 ## Controles
 - Mano derecha: **GAS** abajo a la derecha y **FRENO** a su izquierda. Con el coche parado, el freno da marcha atrás.
 - Mano izquierda: **◀ ▶** abajo a la izquierda.
 - **MANO** (redondo, entre las flechas y el freno): freno de mano para cruzar el coche en las curvas. En ordenador, Espacio.
 - **ENDEREZAR** (arriba a la derecha): si vuelcas, el coche se queda volcado hasta que lo pulses; entonces se levanta y se da la vuelta (1,4 s).
-- **COCHE / VEHÍCULO** (arriba a la izquierda) cambia entre Subaru Impreza WRC, Lancia Stratos, Peugeot 205, buggy, 4x4, pick-up, monster truck y camión. Cada uno tiene su peso, velocidad y agarre.
+- **Vehículos** (en el menú): Subaru Impreza WRC, Lancia Stratos, Peugeot 205, buggy, 4x4, pick-up, monster truck y camión. Cada uno tiene su peso, velocidad y agarre.
 - En ordenador también se juega con las flechas o WASD.
 
 ## Créditos
