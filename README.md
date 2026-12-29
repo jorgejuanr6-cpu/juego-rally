@@ -18,8 +18,12 @@ Física real: suspensión en cada rueda, tracción total, saltos y vuelcos. Gira
 ## Aspecto
 Low poly de colores vivos: cielo azul con nubes, prados verdes, tierra anaranjada y luz de mediodía.
 
+## Mapas
+- **Bosque**: 1 km, río, lago y bosque.
+- **Montaña**: 2 km al estilo 1nsane, con montes para subir, crestas de roca, nieve y una carretera de puerto.
+
 ## Menú
-Al abrir, el menú principal: eliges vehículo con ◀ ▶ y modo (**CARRERA** contra 3 rivales a 5 metas, o **LIBRE** para conducir por el mapa). En la partida, **PAUSA** arriba a la izquierda.
+Al abrir, el menú principal: eliges mapa y vehículo con ◀ ▶ y modo (**CARRERA** contra 3 rivales a 5 metas, o **LIBRE** para conducir por el mapa). En la partida, **PAUSA** arriba a la izquierda.
 
 ## Controles
 - Mano derecha: **GAS** abajo a la derecha y **FRENO** a su izquierda. Con el coche parado, el freno da marcha atrás.
