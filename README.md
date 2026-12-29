@@ -23,10 +23,12 @@ Low poly de colores vivos: cielo azul con nubes, prados verdes, tierra anaranjad
 - Mano izquierda: **◀ ▶** abajo a la izquierda.
 - **MANO** (redondo, entre las flechas y el freno): freno de mano para cruzar el coche en las curvas. En ordenador, Espacio.
 - **ENDEREZAR** (arriba a la derecha): si vuelcas, el coche se queda volcado hasta que lo pulses; entonces se levanta y se da la vuelta (1,4 s).
-- **COCHE** (arriba a la izquierda) cambia entre Subaru Impreza WRC, Lancia Stratos y Peugeot 205.
+- **COCHE / VEHÍCULO** (arriba a la izquierda) cambia entre Subaru Impreza WRC, Lancia Stratos, Peugeot 205, buggy, 4x4, pick-up, monster truck y camión. Cada uno tiene su peso, velocidad y agarre.
 - En ordenador también se juega con las flechas o WASD.
 
 ## Créditos
 - Coches: ["Rally Cars Arcade"](https://sketchfab.com/3d-models/rally-cars-arcade-1eac413065ef4c35b9f43ceab3af5f21) by [The Ash Store](https://sketchfab.com/TheAshAssets), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Buggy: ["Off Road 4X4 racer with 4 different skins"](https://sketchfab.com/3d-models/off-road-4x4-racer-with-4-different-skins-b065496a2a8a4bf6ba6ab4e4fe5ce133) by [Duane's Mind](https://sketchfab.com/duanesmind), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- 4x4, pick-up, monster truck y camión: [Free Low Poly Vehicles Pack](https://opengameart.org/content/free-low-poly-vehicles-pack) de rgsdev (CC0).
 - Árboles: Stylized Nature MegaKit de [Quaternius](https://quaternius.com) (CC0).
 - Motor: [Godot Engine](https://godotengine.org) (licencia MIT, © Juan Linietsky, Ariel Manzur y colaboradores de Godot Engine).
