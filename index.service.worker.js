@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798505027|2584306';
+const CACHE_VERSION = '1798506556|2529758';
 /** @type {string} */
 const CACHE_PREFIX = 'JuegoRally-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
