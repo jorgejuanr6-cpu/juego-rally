@@ -20,7 +20,7 @@ Low poly de colores vivos: cielo azul con nubes, prados verdes, tierra anaranjad
 
 ## Mapas
 - **Bosque**: 1 km, río, lago y bosque.
-- **Montaña**: 2 km al estilo 1nsane, con montes para subir, crestas de roca, nieve y una carretera de puerto.
+- **Montaña**: 2 km al estilo 1nsane, con montes para subir, crestas de roca, nieve y una carretera de puerto. Sin bordes: si sales por un lado, entras por el otro.
 
 ## Menú
 Al abrir, el menú principal: eliges mapa y vehículo con ◀ ▶ y modo (**CARRERA** contra 3 rivales a 5 metas, o **LIBRE** para conducir por el mapa). En la partida, **PAUSA** arriba a la izquierda.
